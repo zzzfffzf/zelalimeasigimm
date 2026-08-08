@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+four-months-forever-1.preview.emergentagent.com	TRUE	/	FALSE	1999999999	__cf_bm	j_t_Ec9W7xUwbl33UQkhgp6bqhpUWVlFwbF5HvsG6i0-1786184451.764957-1.0.1.1-ilUkApJUi5WT5zKwLFVXf.88e_QIAh9hxI_m5OUPC80PfFTjQGtRluvwGRzXQblOU7KrdAGbEayQsrtsh7n_M0NscfPR4LZM5QEviYxnfpD9ASFAdXzMq7ztAJcCvh5f
+preview.emergentagent.com	TRUE	/	FALSE	1999999999	SameSite	None
+
